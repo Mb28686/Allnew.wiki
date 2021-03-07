@@ -1,0 +1,1 @@
+Covid brought a plethora of concerns from toilet paper to total isolation for some of our seniors. I encountered many concerns in my own community regarding seniors not know how to contact loved ones  or medical staff using modern technology.
